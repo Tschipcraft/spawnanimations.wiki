@@ -9,6 +9,8 @@
 - [[A guide on how to add your own entities to the supported list|How-to-add-your-own-entities-to-the-supported-entities]]
 
 ### Available Settings
+These settings will be available when v1.9 releases!
+
 ![Settings](https://tschipcraft.ddns.net/mod_resources/spawn-animations/settings.png)
 
 Activation Distance - Mobs closer to the player than this value will play the animation
