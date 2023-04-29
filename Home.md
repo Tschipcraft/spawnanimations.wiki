@@ -4,13 +4,13 @@
 
 ***
 
+<!---
+
 ### Wiki Content
-- [[Supported entities and animation|Supported-Entities]]
+- [[Supported entities and animations|Supported-Entities]]
 - [[A guide on how to add your own entities to the supported list|How-to-add-your-own-entities-to-the-supported-entities]]
 
 ### Available Settings
-These settings will be available when v1.9 releases!
-
 ![Settings](https://tschipcraft.ddns.net/mod_resources/spawn-animations/settings.png)
 
 Activation Distance - Mobs closer to the player than this value will play the animation
@@ -24,3 +24,5 @@ This data pack features a version checker which notifies you, if you are playing
 ### Compatibility
 
 If you encounter an issue, feel free to [open one here in GitHub](https://github.com/Tschipcraft/spawnanimations/issues).
+
+--->
