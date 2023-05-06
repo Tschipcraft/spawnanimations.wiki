@@ -6,23 +6,36 @@
 
 <!---
 
-### Wiki Content
+### **Wiki Pages:**
 - [[Supported entities and animations|Supported-Entities]]
-- [[A guide on how to add your own entities to the supported list|How-to-add-your-own-entities-to-the-supported-entities]]
+- [[A guide on how to exclude or add your entities to play the dig up animation|Exclude-Include-Entities]]
 
-### Available Settings
-![Settings](https://tschipcraft.ddns.net/mod_resources/spawn-animations/settings.png)
+### **Menu:**
+![Menu](https://github.com/Tschipcraft/spawnanimations/blob/master/wiki/menu.svg)
+<br>
+This menu can be accessed with the command `/trigger tschipcraft.menu`.
 
-Activation Distance - Mobs closer to the player than this value will play the animation
+### **Available Settings:**
+![Activation Distance; Activation Mode; Hide worn armor and tools: on/off; Play block break animation on unsupported blocks: on/off](https://github.com/Tschipcraft/spawnanimations/blob/master/wiki/settings.svg)
+<br>
+This menu can be accessed with the command `/function spawnanimations:settings` or via the menu mentioned above in game.
 
-Activation Mode:
-- Classic: Out of range mobs will stay hidden until a player is in range
-- Vanilla: Out of range mobs will spawn normally
+* **Activation Distance:** Mobs closer to the player than this value will play the animation (Default: 20 blocks)
+* **Activation Mode:** (Default: Classic)
+  * Classic: Out of range mobs will stay hidden until a player is in range
+  * Vanilla: Out of range mobs will spawn normally
+* **Hide worn armor and tools:** If enabled, stores the worn armor and tools in the feet and leggings slot of the hidden entity. It may impact worn armor and tool drop rates and should be disabled if farms are planned for your world (Default: true)
+* **Play block break animation on unsupported blocks:** If enabled, plays a block breaking animation even on blocks that were not hard-coded into the data pack. However, this could lead to unwanted block updates. It should be disabled if you are having issues with Redstone contraptions (Default: true)
 
-This data pack features a version checker which notifies you, if you are playing with an (to the data pack) unknown version. If the data pack works fine on a newer Minecraft version, and I'm just too lazy to update it in time, you can turn it off with the command `/scoreboard players set global tvc_ignore 1`.
+This data pack features a version checker which notifies you, if you are playing with an (to the data pack) unknown version. If the data pack works fine on a newer Minecraft version, and I'm just too lazy to update it in time, you can turn it off with the command `/scoreboard players set $global tvc_ignore 1`.
 
 ### Compatibility
+This data pack implements the [Smithed](https://wiki.smithed.dev/conventions/) and essential [MC Datapacks Discord Server](https://mc-datapacks.github.io/en/conventions/index.html) Conventions to ensure data pack compatibility.
 
-If you encounter an issue, feel free to [open one here in GitHub](https://github.com/Tschipcraft/spawnanimations/issues).
+If you still however encounter an issue, feel free to [open one here in GitHub](https://github.com/Tschipcraft/spawnanimations/issues).
+
+***
+
+![Thumbnail](https://cdn-raw.modrinth.com/data/zrzYrlm0/images/f4f6e44a35b78d74b63044eb07bf14ae6bd9bedf.png)
 
 --->
