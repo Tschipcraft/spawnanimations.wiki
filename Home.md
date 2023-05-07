@@ -1,10 +1,10 @@
 <h2 align="center">Welcome to the Spawn Animations wiki!</h2>
 
+<!---
 > ⚠ This wiki is under construction and is being built for Spawn Animations v1.9 which is not public yet! Come back later!
+--->
 
 ***
-
-<!---
 
 ### **Wiki Pages:**
 - [[Supported entities and animations|Supported-Entities]]
@@ -37,5 +37,3 @@ If you still however encounter an issue, feel free to [open one here in GitHub](
 ***
 
 ![Thumbnail](https://cdn-raw.modrinth.com/data/zrzYrlm0/images/f4f6e44a35b78d74b63044eb07bf14ae6bd9bedf.png)
-
---->
