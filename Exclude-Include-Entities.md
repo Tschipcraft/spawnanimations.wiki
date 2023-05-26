@@ -13,7 +13,7 @@ To exclude or include a specific mob type, for example all zombies, you will hav
 
 ```json
 {
-  "//comment": "Entities specified here will dig themselves up when a player is near or other exclusion criterias are met. You can add your own entities here",
+  "//comment": "Entities specified here will dig themselves up when a player is near or other exclusion criteria are met. You can add your own entities here",
   "replace": false,
   "values": [
     "minecraft:zombie",
