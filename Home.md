@@ -11,12 +11,12 @@
 - [[A guide on how to exclude or add your entities to play the dig up animation|Exclude-Include-Entities]]
 
 ### **Menu:**
-![Menu](https://github.com/Tschipcraft/spawnanimations/blob/master/wiki/menu.svg)
+![Menu](https://raw.githubusercontent.com/Tschipcraft/spawnanimations/master/wiki/menu.svg)
 <br>
 This menu can be accessed with the command `/trigger tschipcraft.menu`.
 
 ### **Available Settings:**
-![Activation Distance; Activation Mode; Hide worn armor and tools: on/off; Play block break animation on unsupported blocks: on/off](https://github.com/Tschipcraft/spawnanimations/blob/master/wiki/settings.svg)
+![Activation Distance; Activation Mode; Hide worn armor and tools: on/off; Play block break animation on unsupported blocks: on/off](https://raw.githubusercontent.com/Tschipcraft/spawnanimations/master/wiki/settings.svg)
 <br>
 This menu can be accessed with the command `/function spawnanimations:settings` or via the menu mentioned above in game.
 
