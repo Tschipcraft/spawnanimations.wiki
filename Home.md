@@ -1,21 +1,17 @@
 <h2 align="center">Welcome to the Spawn Animations wiki!</h2>
 
-<!---
-> ⚠ This wiki is under construction and is being built for Spawn Animations v1.9 which is not public yet! Come back later!
---->
-
 ***
 
-### **Wiki Pages:**
+### **Wiki Pages**
 - [[Supported entities and animations|Supported-Entities]]
-- [[A guide on how to exclude or add your entities to play the dig up animation|Exclude-Include-Entities]]
+- [[Exclude or include entities to existing animations|Exclude-Include-Entities]]
 
-### **Menu:**
+### **Menu**
 ![Menu](https://raw.githubusercontent.com/Tschipcraft/spawnanimations/master/wiki/menu.svg)
 <br>
-This menu can be accessed with the command `/trigger tschipcraft.menu`.
+This menu can be accessed with the command `/trigger tschipcraft.menu` or `/function #tschipcraft:menu`.
 
-### **Available Settings:**
+### **Available Settings**
 ![Activation Distance; Activation Mode; Hide worn armor and tools: on/off; Play block break animation on unsupported blocks: on/off](https://raw.githubusercontent.com/Tschipcraft/spawnanimations/master/wiki/settings.svg)
 <br>
 This menu can be accessed with the command `/function spawnanimations:settings` or via the menu mentioned above in game.
