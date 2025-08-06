@@ -16,12 +16,20 @@ This menu can be accessed with the command `/trigger tschipcraft.menu` or `/func
 <br>
 This menu can be accessed with the command `/function spawnanimations:settings` or via the menu mentioned above in game.
 
-* **Activation Distance:** Mobs closer to the player than this value will play the animation (Default: 20 blocks)
+* **Activation Distance:** (Default: 20 blocks) Mobs closer to the player than this value will play the animation.
 * **Activation Mode:** (Default: Classic)
-  * Classic: Out of range mobs will stay hidden until a player is in range
-  * Vanilla: Out of range mobs will spawn normally
-* **Hide worn armor and tools:** If enabled, stores the worn armor and tools in the feet and leggings slot of the hidden entity. It may impact worn armor and tool drop rates and should be disabled if farms are planned for your world (Default: true)
-* **Play block break animation on unsupported blocks:** If enabled, plays a block breaking animation even on blocks that were not hard-coded into the data pack. However, this could lead to unwanted block updates. It should be disabled if you are having issues with Redstone contraptions (Default: false due to [#16](https://github.com/Tschipcraft/spawnanimations/issues/16))
+  * Classic: Mobs outside the activation range remain hidden until a player is in range.
+  * Vanilla: Mobs outside the activation range spawn normally.
+* **Enable Poof Animation:** (Default: YES) If enabled, some mobs, or mobs without a block to dig up from, will play the poof animation instead.
+* **Play Animation Sounds:** (Default: YES) If enabled, sounds will be played during the animation.
+* **Hide Worn Armor and Tools:** (Default: YES) If enabled, worn armor and tools are stored in the body, feet, or in some versions, leggings slot of a hidden entity.  
+This may impact worn armor and tool drop rates and should be disabled if mob farms are planned for your world.
+* **Hide Emissive Mob Layers:** (Default: YES) If enabled, emissive layers of some mobs (e.g., Endermen, Spiders, and Cave Spiders), or with [Pehkui](https://modrinth.com/project/t5W7Jfwy) all mobs, will be hidden by shrinking them. Requires Pehkui to be installed in Minecraft 1.20.4 and below.  
+This may decrease the efficiency of mob farms due to the changed hitbox size for hidden entities when Pehkui is __not__ installed.
+* **Reduce Hidden Enderman Particles:** (Default: YES) If enabled, the number of particles emitted by hidden Endermen will be reduced by shrinking their hitbox scale. Only applicable when Pehkui is installed.  
+This may decrease the efficiency of Enderman mob farms.
+* **Play Block Break Animation on Unsupported Blocks:** (Default: NO due to [#16](https://github.com/Tschipcraft/spawnanimations/issues/16)) If enabled, the block breaking animation plays on blocks not explicitly supported by Spawn Animations.  
+This could lead to unwanted block updates and should be disabled if you are having issues with Redstone contraptions.
 
 This data pack features a version checker which notifies you, if you are playing with an (to the data pack) unknown version. If the data pack works fine on a newer Minecraft version, and I'm just too lazy to update it in time, you can turn it off with the command `/scoreboard players set $global tvc_ignore 1`.
 
