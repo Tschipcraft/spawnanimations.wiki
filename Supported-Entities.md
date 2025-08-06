@@ -15,7 +15,7 @@ If there is no block to dig up from, the poof animation will play instead.
 <img height="200" alt="Skeleton" title="Skeleton" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/SKELETON.png">
 <img height="200" alt="Stray" title="Stray" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/STRAY.png">
 <img height="200" alt="Bogged" title="Bogged" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/BOGGED.png">
-<img height="200" alt="Wither Skeleton" title="Wither Skeleton" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/WITHER_SKELETON.png">
+<img height="210" alt="Wither Skeleton" title="Wither Skeleton" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/WITHER_SKELETON.png">
 
 <img height="150" alt="Spider" title="Spider" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/SPIDER.png">
 <img height="100" alt="Cave Spider" title="Cave Spider" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/CAVE_SPIDER.png">
