@@ -8,7 +8,7 @@ If there is no block to dig up from, the poof animation will play instead.
 
 <img height="200" alt="Zombie" title="Zombie" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/ZOMBIE.png">
 <img height="200" alt="Husk" title="Husk" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/HUSK.png">
-<img height="210" alt="Drowned" title="Drowned" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/DROWNED.png">
+<img height="200" alt="Drowned" title="Drowned" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/DROWNED.png">
 
 <img height="180" alt="Creeper" title="Creeper" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/CREEPER.png">
 
