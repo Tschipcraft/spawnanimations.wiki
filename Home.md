@@ -18,8 +18,8 @@ This menu can be accessed with the command `/function spawnanimations:settings` 
 
 * **Activation Distance:** (Default: 20 blocks) Mobs closer to the player than this value will play the animation.
 * **Activation Mode:** (Default: Classic)
-  * Classic: Mobs outside the activation range remain hidden until a player is in range.
-  * Vanilla: Mobs outside the activation range spawn normally.
+  * *Classic*: Mobs outside the activation range remain hidden until a player is in range.
+  * *Vanilla*: Mobs outside the activation range spawn normally without an animation. <abbr title="Why? In vanilla, mobs do not spawn if a player is within a 24-block radius (spherical)">When using this option, it is recommended to set the Activation Distance to at least 25 blocks to see the dig-up animation for naturally spawned mobs.</abbr> 
 * **Enable Poof Animation:** (Default: YES) If enabled, some mobs, or mobs without a block to dig up from, will play the poof animation instead.
 * **Play Animation Sounds:** (Default: YES) If enabled, sounds will be played during the animation.
 * **Hide Worn Armor and Tools:** (Default: YES) If enabled, worn armor and tools are stored in the body, feet, or in some versions, leggings slot of a hidden entity.  
