@@ -45,9 +45,11 @@ As an alternative to installing third-party tools for unpacking the mod version,
 
 ## For Developers
 
-To summon a mob that won't be affected by Spawn Animations, you can give it the tag _exclude_ (I should change this to a more unique tag in the next update...).
+To summon a mob that won't be affected by Spawn Animations, you can give it the tag `ts.sa.exclude`.
 
-`/summon zombie ~ ~ ~ {Tags:[exclude]}` or `tag @s add exclude`
+`/summon zombie ~ ~ ~ {Tags:[ts.sa.exclude]}` or `tag @s add ts.sa.exclude`
+
+<sub>For v1.10.3 and below, this tag was simply `exclude`.</sub>
 
 ***
 
