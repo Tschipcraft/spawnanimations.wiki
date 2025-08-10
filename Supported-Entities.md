@@ -44,3 +44,7 @@ Slimes and Magma Cubes will always play the poof animation.
 <summary>🔎 In game screenshot</summary>
 <img alt="Screenshot" src="https://cdn-raw.modrinth.com/data/zrzYrlm0/images/548c9d2a847e8e5050283af8650d561361cacf8f.png">
 </details>
+
+## Mod Support
+
+Check out [Fyoncle's Spawn Animations Compats data pack](https://modrinth.com/project/ofDka6PS).
