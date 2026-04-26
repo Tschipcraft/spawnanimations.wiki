@@ -17,14 +17,14 @@ If there is no block to dig up from, the poof animation will play instead.
 <img height="200" alt="Bogged" title="Bogged" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/BOGGED.png">
 <img height="210" alt="Wither Skeleton" title="Wither Skeleton" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/WITHER_SKELETON.png">
 
-<img height="150" alt="Spider" title="Spider" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/SPIDER.png">
+<img height="140" alt="Spider" title="Spider" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/SPIDER.png">
 <img height="100" alt="Cave Spider" title="Cave Spider" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/CAVE_SPIDER.png">
 
-<img height="320" alt="Enderman" title="Enderman" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/ENDERMAN.png">
+<img height="280" alt="Enderman" title="Enderman" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/ENDERMAN.png">
 
-<img height="230" alt="Zombified Piglin" title="Zombified Piglin" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/ZOMBIFIED_PIGLIN.png">
+<img height="200" alt="Zombified Piglin" title="Zombified Piglin" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/ZOMBIFIED_PIGLIN.png">
 
-<img height="170" alt="Strider" title="Strider" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/STRIDER.png">
+<img height="140" alt="Strider" title="Strider" src="https://raw.githubusercontent.com/Owen1212055/mc-assets/f22fff2383493868b19e61cdef661eb0340e838c/entity-assets/isometric/STRIDER.png">
 
 Nether and End mobs will play additional themed particles like `enderman` or `lava` particles.
 
